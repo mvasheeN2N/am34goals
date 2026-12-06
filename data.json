@@ -1,6 +1,6 @@
 {
  "season": "20262027",
- "updatedAt": "2026-12-05T18:20:38Z",
+ "updatedAt": "2026-12-06T00:24:21Z",
  "players": [
   {
    "id": "matthews",
@@ -255,7 +255,7 @@
     {
      "id": 2026020471,
      "s": "2026-12-06T00:00:00Z",
-     "st": "FUT",
+     "st": "LIVE",
      "o": "CAR",
      "h": false
     },
@@ -280,7 +280,21 @@
      "o": "ANA",
      "h": true
     }
-   ]
+   ],
+   "live": {
+    "id": 2026020471,
+    "st": "LIVE",
+    "o": "CAR",
+    "h": false,
+    "per": 1,
+    "pt": "REG",
+    "clk": "13:09",
+    "intm": false,
+    "fs": 0,
+    "as": 0,
+    "g": 0,
+    "a": 0
+   }
   },
   {
    "id": "mcdavid",
