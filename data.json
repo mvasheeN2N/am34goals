@@ -1,6 +1,6 @@
 {
  "season": "20262027",
- "updatedAt": "2026-12-08T04:36:30Z",
+ "updatedAt": "2026-12-09T01:37:16Z",
  "players": [
   {
    "id": "matthews",
@@ -559,7 +559,7 @@
     {
      "id": 2026020494,
      "s": "2026-12-09T01:00:00Z",
-     "st": "FUT",
+     "st": "LIVE",
      "o": "MIN",
      "h": false
     },
@@ -584,7 +584,21 @@
      "o": "MTL",
      "h": false
     }
-   ]
+   ],
+   "live": {
+    "id": 2026020494,
+    "st": "LIVE",
+    "o": "MIN",
+    "h": false,
+    "per": 1,
+    "pt": "REG",
+    "clk": "04:10",
+    "intm": false,
+    "fs": 2,
+    "as": 1,
+    "g": 0,
+    "a": 0
+   }
   }
  ]
 }
