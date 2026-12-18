@@ -1,6 +1,6 @@
 {
  "season": "20262027",
- "updatedAt": "2026-12-17T23:20:41Z",
+ "updatedAt": "2026-12-18T02:34:35Z",
  "players": [
   {
    "id": "matthews",
@@ -295,7 +295,7 @@
     {
      "id": 2026020553,
      "s": "2026-12-18T00:30:00Z",
-     "st": "FUT",
+     "st": "LIVE",
      "o": "NJD",
      "h": false
     },
@@ -320,7 +320,21 @@
      "o": "DET",
      "h": false
     }
-   ]
+   ],
+   "live": {
+    "id": 2026020553,
+    "st": "LIVE",
+    "o": "NJD",
+    "h": false,
+    "per": 3,
+    "pt": "REG",
+    "clk": "14:47",
+    "intm": false,
+    "fs": 0,
+    "as": 2,
+    "g": 0,
+    "a": 0
+   }
   },
   {
    "id": "mcdavid",
@@ -623,7 +637,7 @@
     {
      "id": 2026020557,
      "s": "2026-12-18T01:00:00Z",
-     "st": "FUT",
+     "st": "LIVE",
      "o": "DAL",
      "h": true
     },
@@ -648,7 +662,21 @@
      "o": "CBJ",
      "h": false
     }
-   ]
+   ],
+   "live": {
+    "id": 2026020557,
+    "st": "LIVE",
+    "o": "DAL",
+    "h": true,
+    "per": 2,
+    "pt": "REG",
+    "clk": "06:50",
+    "intm": false,
+    "fs": 3,
+    "as": 0,
+    "g": 0,
+    "a": 1
+   }
   }
  ]
 }
